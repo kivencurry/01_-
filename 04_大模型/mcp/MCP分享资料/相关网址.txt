@@ -1,0 +1,18 @@
+图片转base64：
+https://www.sojson.com/image2base64.html
+
+
+mcp client官网：
+https://modelcontextprotocol.io/clients
+https://www.pulsemcp.com/clients
+
+
+
+百度千帆AppBuilder的mcp广场：
+https://console.bce.baidu.com/ai_apaas/mcpServerCenter
+
+
+百度搜索开放平台：
+https://sai.baidu.com/
+
+
